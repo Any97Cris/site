@@ -19,6 +19,7 @@
 									<ul class="links">
 										<li><a href="http://www.laravel.com.br/">Laravel BR</a></li>
 										<li><a href="http://www.cakephpbrasil.com.br/">CakePHP Brasil</a></li>
+										<li><a href="http://www.phpmanaus.com.br/">PHP Manaus</a></li>
 									</ul>
 								</section>
 								<section class="4u">
